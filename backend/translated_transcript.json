@@ -1,0 +1,366 @@
+{
+  "source_language": "en",
+  "target_language": "hi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "original_text": "Alright, welcome to the universe. We'll start with the Tyrion Lannister of Physics, the Plank",
+      "translated_text": "ठीक है, विश्व के लिए स्वागत है. हम चिकित्सक Lyanter, Parks के Tyranter के साथ शुरू करेंगे"
+    },
+    {
+      "start": 4.4,
+      "end": 8.06,
+      "original_text": "Length, which is the smallest thing you can sensibly talk about, probably.",
+      "translated_text": "लंबाई, जो शायद आप शायद सही तरह से बात कर सकते हैं ।"
+    },
+    {
+      "start": 8.06,
+      "end": 11.88,
+      "original_text": "Next up, we lose our subatomic particle virginity and meet our first neutrino. Don't worry,",
+      "translated_text": "अगले, हम अपने उप-रूप कण के भीतर खो देते हैं और हमारी पहली नीयंपर से मुलाकात करते हैं. चिंता मत करो,"
+    },
+    {
+      "start": 11.88,
+      "end": 15.64,
+      "original_text": "she's lovely, and she has lots of friends. There are around 65 billion of them, passing",
+      "translated_text": "वह सुंदर है, और उसके बहुत सारे दोस्त हैं. वहाँ 65 अरब के आसपास हैं, गुजरते हैं"
+    },
+    {
+      "start": 15.64,
+      "end": 19.92,
+      "original_text": "through just one square centimeter of earth every second. Up next, we bump into quarks,",
+      "translated_text": "एक वर्ग से पृथ्वी की हर एक सेकंड में दो टुकड़े हो जाते हैं।"
+    },
+    {
+      "start": 19.92,
+      "end": 24.96,
+      "original_text": "these come in seven flavors, up, down, strange, charm, top bottom, and banana. These are about",
+      "translated_text": "ये सात स्वाद, ऊपर, नीचे, अनोखा, आकर्षण, ऊपर नीचे, नीचे केले और केले में आते हैं ।"
+    },
+    {
+      "start": 24.96,
+      "end": 28.68,
+      "original_text": "as close to the building blocks of nature as we've managed to get so far. Next up, we get",
+      "translated_text": "जैसे हम अभी तक प्राप्त करने में सफल रहे हैं प्रकृति के निर्माण ब्लॉक के करीब के रूप में, हम मिलता है"
+    },
+    {
+      "start": 28.68,
+      "end": 33.34,
+      "original_text": "to the A-list celebrities of the subatomic world, Derek Neutron and Barbara Proton. Usually",
+      "translated_text": "उप-माधित दुनिया की एक सूची की सूचना के लिए, डेकमोट और बार्नेथ प्रोटन।"
+    },
+    {
+      "start": 33.34,
+      "end": 37.9,
+      "original_text": "they engage in a three-way with carbon electron in a kinky arrangement known as atoms. Funny",
+      "translated_text": "वे एक सहसाहौटे के साथ एक सहसावे में एक तीनवेज के साथ संलग्न करते हैं जिसमें परमाणुओं के नाम पर होते हैं।"
+    },
+    {
+      "start": 37.9,
+      "end": 41.76,
+      "original_text": "thing about subatomic particles, sometimes they behave as waves, other times as particles",
+      "translated_text": "पर्यावरणीय कण के बारे में बात, कभी कभी - कभी वे लहरें, अन्य बार जैसे कि कण"
+    },
+    {
+      "start": 41.76,
+      "end": 44.82,
+      "original_text": "depending on how they're feeling, and whether or not they're on their period, which brings",
+      "translated_text": "वे महसूस कर रहे हैं कि कैसे पर निर्भर करता है, और क्या नहीं वे अपने अवधि पर हैं, जो लाता है"
+    },
+    {
+      "start": 44.82,
+      "end": 49.5,
+      "original_text": "us to some more celebrities you will have heard of, such as Helium, Hydrogen, Carbon and Seasium.",
+      "translated_text": "हमें कुछ और मशहूर विज्ञापनों के लिए आप के बारे में सुना होगा, जैसे कि हेलियम, हाइवेव, कार्बन और समुद्रीियम."
+    },
+    {
+      "start": 49.5,
+      "end": 53.36,
+      "original_text": "All of this stuff so far, and everything in the universe is controlled by four forces.",
+      "translated_text": "यह सब कुछ अब तक के लिए है, और विश्‍व में जो कुछ है चार शक्‍तियों द्वारा नियंत्रित है ।"
+    },
+    {
+      "start": 53.36,
+      "end": 57.1,
+      "original_text": "The strong force, which generally binds quarks, protons, and neutrons together, then there's",
+      "translated_text": "जो आमतौर पर कवर, scts, sons, और Ninons एक साथ, तो वहाँ है"
+    },
+    {
+      "start": 57.1,
+      "end": 60.8,
+      "original_text": "the weak force, which regulates radioactive decay, the electro-magnetic force, which holds",
+      "translated_text": "कमजोर बल, जो रेडियो- एक्टिव सड़ता है, चुने गए स्किपिक बल, जो रखता है"
+    },
+    {
+      "start": 60.8,
+      "end": 64.66,
+      "original_text": "atoms and molecules together, basically, and finally gravity, who is the promiscuous",
+      "translated_text": "परमाणु और अणु, मूल रूप से, और अंततः गुरुत्वाकर्षण, जो एग्विन है"
+    },
+    {
+      "start": 64.66,
+      "end": 68.14,
+      "original_text": "harcy of physics, and regulates everything else, like universes. But we'll get to that",
+      "translated_text": "भौतिकता, और सब कुछ, विश्व की तरह नियंत्रित करता है। लेकिन हम उस के लिए मिल जाएगा"
+    },
+    {
+      "start": 68.14,
+      "end": 71.86,
+      "original_text": "later. All this stuff is contained in a neat little package called the standard model,",
+      "translated_text": "बाद में. यह सब सामान एक साफ ढंग से सेट है एक छोटे से पैकेज में, जिसे मानक मॉडल कहा जाता है,"
+    },
+    {
+      "start": 71.86,
+      "end": 75.38,
+      "original_text": "and is about as close to a theory of everything we've managed to get so far. Generally, little",
+      "translated_text": "और के रूप में करीब है सब कुछ के लिए हम अब तक तक प्राप्त करने में कामयाब रहे हैं. सामान्य रूप से, थोड़ा,"
+    },
+    {
+      "start": 75.38,
+      "end": 78.94,
+      "original_text": "stuff comes under the title Quantum Physics, and big stuff, which we'll get to in a moment,",
+      "translated_text": "सामान शीर्षक के तहत आता है, और बड़े सामान, जो हम एक पल में मिलेगा,"
+    },
+    {
+      "start": 78.94,
+      "end": 82.26,
+      "original_text": "is known as relativistic physics. Scientists are working very hard on getting the two of",
+      "translated_text": "वैज्ञानिक दो - दो पाने के लिए बहुत मेहनत कर रहे हैं"
+    },
+    {
+      "start": 82.26,
+      "end": 85.66,
+      "original_text": "them to move in together, but currently they have severe commitment issues. A little further",
+      "translated_text": "उन्हें एक साथ चलने के लिए, लेकिन वर्तमान में उनके पास कड़ी प्रतिज्ञा की समस्याएँ हैं ।"
+    },
+    {
+      "start": 85.66,
+      "end": 91.18,
+      "original_text": "up, when we get to the code of life, the oxyrobenucleic acid, also known as denaa. Denaa is made",
+      "translated_text": "ऊपर, जब हम जीवन के कोड, बैलेरोबिक अम्ल में मिलता है, तो भी दाँता के नाम से जाना जाता है ।"
+    },
+    {
+      "start": 91.18,
+      "end": 96.1,
+      "original_text": "of a sneeze called atigua, or adenine, thymine, cytosine, and guanine. Depending on how",
+      "translated_text": "एक परोसना, या कैफीन, आपके अति - सूक्ष्म, कैफीन, और तिसी का नाम है ।"
+    },
+    {
+      "start": 96.1,
+      "end": 99.82,
+      "original_text": "these are arranged, you can get anything from the Ebola virus to Papyrus, to the German",
+      "translated_text": "इन इंतज़ाम किए गए हैं, आप इग्रोफा वायरस से कुछ भी जर्मन तक ले सकते हैं"
+    },
+    {
+      "start": 99.82,
+      "end": 104.26,
+      "original_text": "iris, to Miley Cyrus. Up some more, and we get to cells, some top favourites, including red",
+      "translated_text": "Pidis, मीली कुस्रू के लिए. कुछ और अधिक ऊपर, और हम कोशिकाओं में मिलता है, कुछ शीर्ष पसंदीदा, जिनमें लाल शामिल है"
+    },
+    {
+      "start": 104.26,
+      "end": 108.46,
+      "original_text": "blood, white blood, dendritic, and soft. The next level above that should be familiar,",
+      "translated_text": "खून, सफेद खून, दाँत और नरम ।"
+    },
+    {
+      "start": 108.46,
+      "end": 112.98,
+      "original_text": "this is where we find raindrops, blue whales, hacky sacks, red tube, the human race, as",
+      "translated_text": "यह है जहां हम लेप, नीला व्हेल, हैकनी बोर, लाल ट्यूब, मानव जाति, के रूप में मिल गया है"
+    },
+    {
+      "start": 112.98,
+      "end": 117.1,
+      "original_text": "well as Norway. Out to little further, now we're looking down on all of human history,",
+      "translated_text": "साथ ही नॉर्वे. थोड़ी आगे, अब हम मानव इतिहास के सभी पर देख रहे हैं,"
+    },
+    {
+      "start": 117.1,
+      "end": 121.18,
+      "original_text": "including all of your insecurities, mortgage repayments, and ex-sexual partners, which reminds",
+      "translated_text": "और तुममें से जो लोग ज्यादा दौलत और ताकत वालें है उनको भी जिन्हें वह याद दिला रहे है"
+    },
+    {
+      "start": 121.18,
+      "end": 125.62,
+      "original_text": "me of Natasha. You're a bitch. Moving on, we get to the 8 planets",
+      "translated_text": "मुझे Naaaaaa के. आप एक कुतिया हैं. पर जा रहे हैं, हम 8 ग्रहों के लिए मिलता है"
+    },
+    {
+      "start": 125.62,
+      "end": 129.66,
+      "original_text": "and 146 memes of our cellar system, which doesn't count Pluto, because you're not a planet",
+      "translated_text": "और 146 मेरोम हमारे तहखाने प्रणाली के, जो प्लूटो नहीं गिनता क्योंकि आप एक ग्रह नहीं हैं"
+    },
+    {
+      "start": 129.66,
+      "end": 133.5,
+      "original_text": "Pluto. You're done mate, it's over. Yeah, then there's the sun, which is a 4 and a half",
+      "translated_text": "प्लूटो. आप दोस्त कर रहे हैं, यह खत्म हो गया है. हाँ, तो सूरज है, जो एक 4 और एक आधा है."
+    },
+    {
+      "start": 133.5,
+      "end": 136.86,
+      "original_text": "billion year old burning ball of hydrogen and helium. Several billion years from now,",
+      "translated_text": "अब से कई अरब साल के अंदर, येलियम की गेंद जलती हैं ।"
+    },
+    {
+      "start": 136.86,
+      "end": 140.5,
+      "original_text": "the sun will rage quit, and turn into a red giant, gobbling whatever's left of our planet",
+      "translated_text": "सूरज क्रोध छोड़ जाएगा, और एक लाल विशाल में बदल जाएगा, हमारे ग्रह के बचे हुए कुछ भी हिलाना"
+    },
+    {
+      "start": 140.5,
+      "end": 144.1,
+      "original_text": "by then. Out again, we find the Milky Way. The Milky Way contains at least a hundred",
+      "translated_text": "फिर से बाहर, हम आकाश की ओर देखते हैं ।"
+    },
+    {
+      "start": 144.1,
+      "end": 147.86,
+      "original_text": "billion stars. Stars can be by themselves, or orbiting each other, called the binary",
+      "translated_text": "अरब तारे । तारे खुद अपने द्वारा, या एक दूसरे को गिन सकते हैं, जिन्हें द्विचर कहा जाता है"
+    },
+    {
+      "start": 147.86,
+      "end": 152.18,
+      "original_text": "star system, or occasionally a group of three, which is called a trinary, ternary, or",
+      "translated_text": "तारा व्यवस्था या कभी - कभी तीन का एक समूह, जिसे एक ट्रॉरी, या कभी - कभी न्यूरेरी कहा जाता है"
+    },
+    {
+      "start": 152.18,
+      "end": 155.82,
+      "original_text": "menage a star. And that's not all. There's also nebulae, which are little starry",
+      "translated_text": "एक तारे को पकड़ लो और वह सब नहीं है. वहाँ भी नबॉब्राला है, जो छोटी सी तारेी हैं."
+    },
+    {
+      "start": 155.82,
+      "end": 158.9,
+      "original_text": "worms, where lots of stars are born. Moons, which either come from planets or random",
+      "translated_text": "कीड़े, जिनमें बहुत सारे तारे पैदा होते हैं ।"
+    },
+    {
+      "start": 158.9,
+      "end": 162.62,
+      "original_text": "floating matter, and comets, meteors, and a million other types of astronomical bodies",
+      "translated_text": "ये सूरज की रोशनी से भरे हुए हैं ।"
+    },
+    {
+      "start": 162.62,
+      "end": 165.38,
+      "original_text": "that they're simply isn't time to talk about. At the centre of our galaxy, and lots",
+      "translated_text": "कि वे बस के बारे में बात करने का समय नहीं है. हमारी आकाशगंगा के केंद्र में, और बहुत सारा सामान"
+    },
+    {
+      "start": 165.38,
+      "end": 169.06,
+      "original_text": "of other galaxies are black holes. These are enormous worlds of gravity that suck matter",
+      "translated_text": "अन्य खगोलीयों में काले बिल होते हैं ।"
+    },
+    {
+      "start": 169.06,
+      "end": 173.34,
+      "original_text": "in and distort time. Fun fact, if you held your breath while falling into a black hole,",
+      "translated_text": "समय और बिगड़ जाओ, और यदि तुम सांस को काला बिल में फंसते हो,"
+    },
+    {
+      "start": 173.34,
+      "end": 177.3,
+      "original_text": "you would die, obviously. And then there's the rest of the universe. The Milky Way, our",
+      "translated_text": "आप जाहिर है, मर जाएगा. और फिर बाकी विश्‍व की है. आकाश की ओर, हमारा"
+    },
+    {
+      "start": 177.3,
+      "end": 181.14,
+      "original_text": "galaxy, is one of at least a hundred billion galaxies, each one prettier than the last.",
+      "translated_text": "आकाशगंगा कम - से - कम सौ अरब की एक है, हर एक व्यक्‍ति पिछली से भी ज़्यादा ।"
+    },
+    {
+      "start": 181.14,
+      "end": 184.26,
+      "original_text": "Since there are a hundred billion galaxies, with at least a hundred billion stars in",
+      "translated_text": "क्योंकि एक सौ अरब तारे हैं, और कम से कम एक अरब तारे हैं"
+    },
+    {
+      "start": 184.26,
+      "end": 188.94,
+      "original_text": "them, that means there are at least a hundred billion trillion stars in the universe.",
+      "translated_text": "और इनकी वजह से विश्‍व में कम - से - कम एक अरब तारे हैं ।"
+    },
+    {
+      "start": 188.94,
+      "end": 192.86,
+      "original_text": "The universe itself, as far as we're aware, is about 93 billion light years across, or",
+      "translated_text": "अंतरिक्ष में खुद ही, जहां तक हम जानते हैं,  93 अरब प्रकाश वर्ष भर के बारे में है, या"
+    },
+    {
+      "start": 192.86,
+      "end": 196.34,
+      "original_text": "to put it another way, if you're traveling at the speed of light, 300 million meters per",
+      "translated_text": "इसे एक और तरह से डाल, आप प्रकाश की गति पर यात्रा कर रहे हैं, 300 करोड़ मीटर प्रति"
+    },
+    {
+      "start": 196.34,
+      "end": 199.78,
+      "original_text": "second, it would take 93 billion years to get from one side to the other, except for",
+      "translated_text": "दूसरा, सिर्फ़ एक तरफ से, केवल एक तरफ से  93 अरब साल तक ले जाना होगा"
+    },
+    {
+      "start": 199.78,
+      "end": 204.18,
+      "original_text": "the fact that the universe is expanding, and the expansion is getting faster, which literally",
+      "translated_text": "यह सच है कि विश्‍व बढ़ता जा रहा है, और बढ़ता जा रहा है, जिसका शाब्दिक अर्थ है"
+    },
+    {
+      "start": 204.18,
+      "end": 209.06,
+      "original_text": "makes no sense. And yeah, that's about it, really. Oh, except there might be parallel",
+      "translated_text": "कोई मतलब नहीं है. और हाँ, यह इसके बारे में है, वास्तव में. ओह, सिवाय कुछ भी समानांतर हो सकता है"
+    },
+    {
+      "start": 209.06,
+      "end": 215.78,
+      "original_text": "universes, and hidden dimensions of space. And we completely forgot about time. The universe",
+      "translated_text": "अंतरिक्ष के बारे में विश्‍वमंडल, और अंतरिक्ष के छुपे आयाम ।"
+    },
+    {
+      "start": 215.78,
+      "end": 218.9,
+      "original_text": "began if you can call it that about 14 billion years ago, and the first few galaxies",
+      "translated_text": "अगर आप इसे करीब 14 अरब साल पहले कह सकते हैं, और पहले की कुछ नदियों को"
+    },
+    {
+      "start": 218.9,
+      "end": 221.82,
+      "original_text": "turned up a few hundred million years later. A few hundred million years after that, you",
+      "translated_text": "इसके बाद कुछ लाख साल लग गए, उसके बाद, तुम"
+    },
+    {
+      "start": 221.82,
+      "end": 224.94,
+      "original_text": "get the Milky Way, another few, and you've got a very young Earth, the notions, then life",
+      "translated_text": "आकाश, अन्य कुछ, मिल जाता है और आप एक बहुत ही युवा पृथ्वी, नहीं, तो जीवन, मिल गया है"
+    },
+    {
+      "start": 224.94,
+      "end": 229.7,
+      "original_text": "a bit later, reptiles, dinosaurs, game over for dinosaurs, sorry chaps, evolution of hominids,",
+      "translated_text": "थोड़ा बाद में, Syoss, Meososers के लिए खेल, Merososs के लिए, आदमी, हो्स के विकास,"
+    },
+    {
+      "start": 229.7,
+      "end": 236.02,
+      "original_text": "and finally all of our bullshit here, or here, or here, maybe, it's kind of hard to tell",
+      "translated_text": "और अंत में यहाँ, या यहाँ, या यहाँ, यह बताना मुश्किल है"
+    },
+    {
+      "start": 236.02,
+      "end": 241.54,
+      "original_text": "because we're so insignificant. Anyway, nothing means anything and we're all gonna die. Bye then!",
+      "translated_text": "क्योंकि हम इतने मामूली हैं. वैसे भी, कुछ भी मतलब है और हम सब मरने वाले हैं. अलविदा!"
+    }
+  ]
+}
