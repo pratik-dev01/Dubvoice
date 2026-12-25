@@ -8,7 +8,7 @@ An AI-powered English-to-Hindi video dubbing pipeline built incrementally in Pyt
 | --- | --- | --- | --- |
 | Phase 1 | Audio Processing (FFmpeg + SoundFile) | Done | `backend/src/audio_info.py`, `backend/audio.wav` |
 | Phase 2 | Speech-to-Text (Faster-Whisper) | Done | `backend/src/transcribe.py`, `backend/transcript.json` |
-| Phase 3 | Translation (English → Hindi, Opus-MT) | Done | `backend/src/transcript_loader.py`, `backend/src/translate.py`, `backend/translated_transcript.json` |
+| Phase 3 | Context-Aware Hinglish Translation (`ollama` / `gemini` / `opus-mt`) | Updated | `backend/src/transcript_loader.py`, `backend/src/translate.py`, `backend/translated_transcript.json` |
 | Phase 4 | Speech Generation (Hindi TTS, `edge-tts`) | Done | `backend/src/tts.py`, `backend/output/hindi_segments/`, `backend/output/hindi_audio.wav`, `backend/output/audio_metadata.json` |
 | Phase 5 | Audio Synchronization (FFmpeg `atempo`) | Done | `backend/src/sync_audio.py`, `backend/output/synchronized_hindi_audio.wav`, `backend/output/sync_report.json` |
 | Phase 6 | Video Rendering (FFmpeg + FFprobe) | Done | `backend/src/render_video.py`, `backend/output/dubbed_video.mp4` |
@@ -99,8 +99,13 @@ source venv/bin/activate
 # Phase 2: Speech-to-Text (backend/audio.wav -> backend/transcript.json)
 python3 backend/src/transcribe.py
 
-# Phase 3: Translate EN -> HI (backend/transcript.json -> backend/translated_transcript.json)
+# Phase 3: Translate EN -> Hinglish (default: Ollama qwen2.5:3b)
+# Ensure Ollama is running first: ollama serve && ollama pull qwen2.5:3b
 python3 backend/src/translate.py
+
+# Or choose a provider explicitly:
+DUBVOICE_TRANSLATION_PROVIDER=gemini GEMINI_API_KEY=... python3 backend/src/translate.py
+DUBVOICE_TRANSLATION_PROVIDER=opus-mt python3 backend/src/translate.py
 
 # Phase 4: Hindi TTS (backend/translated_transcript.json -> backend/output/hindi_audio.wav)
 python3 backend/src/tts.py
@@ -162,7 +167,10 @@ Interactive API docs are available at `http://127.0.0.1:8000/docs`.
 
 ## Known Notes & Limitations
 - **Phase 4 (`edge-tts`)** requires internet access to reach Microsoft's neural TTS endpoint and uses a single voice (`hi-IN-MadhurNeural`, switchable to `hi-IN-SwaraNeural`) rather than voice cloning.
-- **Phase 3 (`Helsinki-NLP/opus-mt-en-hi`)** translates segment-by-segment without cross-segment context, so idioms and split sentences can sound literal.
+- **Phase 3 (translation providers):**
+  - Default **`ollama` (`qwen2.5:3b`)** runs locally/offline (~2.0 GB model), fitting much more comfortably on a 15–16 GB RAM CPU laptop without heavy swap pressure. You can override it via `OLLAMA_MODEL` in `.env` (e.g., `qwen2.5:7b` if you have enough free RAM).
+  - Optional **`gemini` (`gemini-2.0-flash`)** requires `GEMINI_API_KEY` and internet access.
+  - Legacy **`opus-mt` (`Helsinki-NLP/opus-mt-en-hi`)** translates segment-by-segment without context; fallback is **disabled by default** (`DUBVOICE_ALLOW_TRANSLATION_FALLBACK=false`) and always recorded in `providers_used` / `fallback_used` when enabled.
 - **Phase 5 (sync)** uses pure silence in gaps (no background music/SFX mixing yet) and speeds up longer Hindi segments via FFmpeg `atempo` (preserving pitch).
 - **Phase 6 (render)** outputs audio-only dubbing (no AI lip sync yet).
 

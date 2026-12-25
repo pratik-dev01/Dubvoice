@@ -17,6 +17,7 @@ from transcribe import (  # noqa: E402
 )
 from transcript_loader import load_transcript  # noqa: E402
 from translate import (  # noqa: E402
+    create_fallback_translator_if_enabled,
     create_translator,
     save_translated_transcript,
     translate_transcript,
@@ -101,11 +102,16 @@ def process_video(
     transcript = transcribe_audio(audio_path, whisper_model)
     save_transcript(transcript, transcript_path)
 
-    # Phase 3: Translation (EN -> HI)
+    # Phase 3: Translation (EN -> Hinglish / HI)
     report("translating")
     loaded_transcript = load_transcript(transcript_path)
-    translator = create_translator("opus-mt")
-    translated = translate_transcript(loaded_transcript, translator)
+    translator = create_translator()
+    fallback_translator = create_fallback_translator_if_enabled(translator)
+    translated = translate_transcript(
+        loaded_transcript,
+        translator,
+        fallback_translator=fallback_translator,
+    )
     save_translated_transcript(translated, translated_path)
 
     # Phase 4: Hindi TTS generation

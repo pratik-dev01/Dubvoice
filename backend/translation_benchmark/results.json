@@ -1,0 +1,601 @@
+{
+  "generated_at": "2026-12-25T07:13:13.336164+00:00",
+  "provider_used": "ollama:qwen2.5:3b",
+  "total_tests": 24,
+  "succeeded": 24,
+  "failed": 0,
+  "results": [
+    {
+      "id": "bench_01",
+      "category": "casual_conversation",
+      "english": "I was about to call you.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "मैं बस तुम्हें call करने ही वाला था।",
+      "must_preserve_meaning": "The speaker was on the verge of calling the listener right before this moment.",
+      "expected_english_terms": [
+        "call"
+      ],
+      "actual_output": "मैं तुमसे करके हो रहा था।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.913,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "call"
+        ]
+      }
+    },
+    {
+      "id": "bench_02",
+      "category": "casual_conversation",
+      "english": "That's not what I meant.",
+      "context_before": [
+        "Wait, so you think my idea is bad?"
+      ],
+      "context_after": [],
+      "expected_hinglish": "मेरा मतलब वो नहीं था।",
+      "must_preserve_meaning": "Clarifies a misunderstanding about the speaker's intention.",
+      "expected_english_terms": [],
+      "actual_output": "Aur yeh nahi ab tak samajh aaya tha.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.755,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": false,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_03",
+      "category": "casual_conversation",
+      "english": "Let's grab a quick coffee after this meeting.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "इस meeting के बाद जल्दी से coffee पीते हैं।",
+      "must_preserve_meaning": "Suggestion to get coffee briefly once the meeting finishes.",
+      "expected_english_terms": [
+        "meeting",
+        "coffee"
+      ],
+      "actual_output": "कैफ़े तालिया करेंगे, इही मिट्टी से हटने पर।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.129,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "meeting",
+          "coffee"
+        ]
+      }
+    },
+    {
+      "id": "bench_04",
+      "category": "idioms_and_expressions",
+      "english": "Let's just jump right in.",
+      "context_before": [
+        "Welcome back everyone, today we are building a REST API."
+      ],
+      "context_after": [],
+      "expected_hinglish": "चलिए सीधे शुरू करते हैं।",
+      "must_preserve_meaning": "Start immediately without wasting time (must NOT translate 'jump' literally as कूदना).",
+      "expected_english_terms": [],
+      "actual_output": "जबाब आपके है सभी, अब REST API को निर्माण करना लें",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.117,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_05",
+      "category": "idioms_and_expressions",
+      "english": "I didn't see that coming.",
+      "context_before": [
+        "He actually deleted the production database."
+      ],
+      "context_after": [],
+      "expected_hinglish": "मुझे बिल्कुल उम्मीद नहीं थी कि ऐसा होगा।",
+      "must_preserve_meaning": "Expresses complete surprise at an unexpected event (must NOT translate 'see' literally).",
+      "expected_english_terms": [],
+      "actual_output": "मैं यहाँ नहीं देखा था कि यह हो सकता है।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.087,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_06",
+      "category": "idioms_and_expressions",
+      "english": "Don't jump to conclusions.",
+      "context_before": [
+        "The build failed, so someone must have broken main."
+      ],
+      "context_after": [],
+      "expected_hinglish": "जल्दी से किसी conclusion पर मत पहुँचना।",
+      "must_preserve_meaning": "Warning not to judge or decide before knowing all the facts (must NOT translate 'jump' literally).",
+      "expected_english_terms": [],
+      "actual_output": "कल्पना नहीं करने में रोको।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.894,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_07",
+      "category": "idioms_and_expressions",
+      "english": "Something seems off here.",
+      "context_before": [
+        "All tests pass locally, but the server returns 500."
+      ],
+      "context_after": [],
+      "expected_hinglish": "यहाँ कुछ गड़बड़ लग रही है।",
+      "must_preserve_meaning": "Indicates something feels wrong, suspicious, or abnormal.",
+      "expected_english_terms": [],
+      "actual_output": "कुछ भीमरणीय है यहाँ।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.834,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_08",
+      "category": "questions_and_instructions",
+      "english": "Can you check why the server keeps restarting?",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "क्या तुम check कर सकते हो कि server बार-बार restart क्यों हो रहा है?",
+      "must_preserve_meaning": "Request to investigate repeated server restarts.",
+      "expected_english_terms": [
+        "server",
+        "restart"
+      ],
+      "actual_output": "कैसे जांचें कि सर्वर तोपीली होता रहता?",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.999,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "server",
+          "restart"
+        ]
+      }
+    },
+    {
+      "id": "bench_09",
+      "category": "questions_and_instructions",
+      "english": "Click on the settings icon and turn off notifications.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "Settings icon पर click करो और notifications off कर दो।",
+      "must_preserve_meaning": "Clear two-step UI instruction to disable notifications.",
+      "expected_english_terms": [
+        "settings",
+        "icon",
+        "click",
+        "notifications"
+      ],
+      "actual_output": "फाइसलाइट पर चिपके आइना को चुंबकीय नोटिफिकेशन को मार्बल को दिखाएँ और ये हटाओ.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.561,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "settings",
+          "icon",
+          "click",
+          "notifications"
+        ]
+      }
+    },
+    {
+      "id": "bench_10",
+      "category": "questions_and_instructions",
+      "english": "Make sure you commit your changes before switching branches.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "Branch switch करने से पहले अपने changes commit करना मत भूलना।",
+      "must_preserve_meaning": "Git instruction to save work via commit before changing branch.",
+      "expected_english_terms": [
+        "commit",
+        "branch"
+      ],
+      "actual_output": "Changes ko update karo tab tak aage badhne se phele hi branch change karne ke liye.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.902,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": false,
+        "retained_terms": [
+          "branch"
+        ],
+        "missing_terms": [
+          "commit"
+        ]
+      }
+    },
+    {
+      "id": "bench_11",
+      "category": "emotional_dialogue",
+      "english": "You have got to be kidding me.",
+      "context_before": [
+        "We have to redo the entire deployment tonight."
+      ],
+      "context_after": [],
+      "expected_hinglish": "तुम मज़ाक कर रहे हो ना!",
+      "must_preserve_meaning": "Strong disbelief or frustration.",
+      "expected_english_terms": [],
+      "actual_output": "You have got to be kidding me.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.648,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": false,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_12",
+      "category": "emotional_dialogue",
+      "english": "Honestly, I'm really proud of how far we've come.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "सच कहूँ तो, मुझे सच में proud feel हो रहा है कि हम कितनी दूर आ गए हैं।",
+      "must_preserve_meaning": "Warm, sincere pride in progress made.",
+      "expected_english_terms": [],
+      "actual_output": "अच्छा लेकिन, हमारी परवाह कैसे तेजी से आई है!",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.135,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_13",
+      "category": "emotional_dialogue",
+      "english": "I'm exhausted, let's wrap this up for today.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "मैं बहुत थक गया हूँ, आज के लिए यहीं wrap up करते हैं।",
+      "must_preserve_meaning": "Speaker is tired and wants to finish/stop working for the day.",
+      "expected_english_terms": [],
+      "actual_output": "मैं बिलक्का हो गया, आज के साथ यह अब रखेंगे.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.127,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_14",
+      "category": "technical_conversations",
+      "english": "We need to upload the file to the server before processing it.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "Process करने से पहले हमें file server पर upload करनी होगी।",
+      "must_preserve_meaning": "Upload must happen prior to processing; keep technical terms natural.",
+      "expected_english_terms": [
+        "file",
+        "server",
+        "upload"
+      ],
+      "actual_output": "फाइल आर्सेनल करने से पहलूं, मामला प्रोसेस करना होगा.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.199,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "file",
+          "server",
+          "upload"
+        ]
+      }
+    },
+    {
+      "id": "bench_15",
+      "category": "technical_conversations",
+      "english": "This doesn't make sense. We need to figure out what went wrong.",
+      "context_before": [
+        "The query returned zero rows even though the record exists."
+      ],
+      "context_after": [],
+      "expected_hinglish": "यह समझ नहीं आ रहा। हमें पता लगाना होगा कि गड़बड़ कहाँ हुई।",
+      "must_preserve_meaning": "Confusion about an illogical outcome and need to debug the cause.",
+      "expected_english_terms": [],
+      "actual_output": "यह तर्क नहीं है। किसी से प्राप्ति का विश्लेषण खाली मामले हो रहा है, अतः हमें इसकी गलती का निजी संशोधन करना पड़ेगा।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 2.063,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_16",
+      "category": "technical_conversations",
+      "english": "We need to get this done before the deadline.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "हमें यह काम deadline से पहले पूरा करना होगा।",
+      "must_preserve_meaning": "Urgent obligation to finish the task prior to the deadline.",
+      "expected_english_terms": [
+        "deadline"
+      ],
+      "actual_output": "काम करना हमें अवधि से पहले ज़रूरी है",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.047,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "deadline"
+        ]
+      }
+    },
+    {
+      "id": "bench_17",
+      "category": "technical_conversations",
+      "english": "If you cache the API response, the page will load way faster.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "अगर तुम API response को cache कर लोगे, तो page काफी fast load होगा।",
+      "must_preserve_meaning": "Explains caching improves frontend load speed.",
+      "expected_english_terms": [
+        "API",
+        "response",
+        "cache",
+        "page",
+        "load"
+      ],
+      "actual_output": "API का अंतर्जाल पुनरावृत्ती करके, हमें सचिब में भोजन खाना आया जाएगा।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.427,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [
+          "API"
+        ],
+        "missing_terms": [
+          "response",
+          "cache",
+          "page",
+          "load"
+        ]
+      }
+    },
+    {
+      "id": "bench_18",
+      "category": "multi_sentence_context",
+      "english": "We'll start with the smallest thing you can sensibly talk about, the Planck",
+      "context_before": [
+        "Alright, welcome to the universe."
+      ],
+      "context_after": [
+        "Length, which is way tinier than any atom."
+      ],
+      "expected_hinglish": "हम उस सबसे छोटी चीज़ से शुरू करेंगे जिसके बारे में बात की जा सकती है — Planck",
+      "must_preserve_meaning": "Preserves 'Planck' as part of 'Planck Length' split across segments using context_after.",
+      "expected_english_terms": [
+        "Planck"
+      ],
+      "actual_output": "We'll start with the smallest thing you can sensibly talk about, the Planck लंबाई, जो किसी भी अटम से भी छोटा है।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.314,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [
+          "Planck"
+        ],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_19",
+      "category": "multi_sentence_context",
+      "english": "It sounded great in theory, until we tried it on real user data.",
+      "context_before": [
+        "The algorithm reduced memory usage by half in our benchmark."
+      ],
+      "context_after": [
+        "Memory spiked whenever a file exceeded 100 MB."
+      ],
+      "expected_hinglish": "Theory में यह बहुत अच्छा लग रहा था, लेकिन जब हमने इसे real user data पर try किया तो बात अलग थी।",
+      "must_preserve_meaning": "Contrast between theoretical success and real-world failure with user data.",
+      "expected_english_terms": [
+        "data"
+      ],
+      "actual_output": "सिस्टम में रिमेयर सुधारना की तरह, यह वास्तव में जैसे डाटा पर लगाए गए थे.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.533,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "data"
+        ]
+      }
+    },
+    {
+      "id": "bench_20",
+      "category": "phrasal_verbs",
+      "english": "I'll look into it and get back to you.",
+      "context_before": [
+        "Users are reporting slow login times today."
+      ],
+      "context_after": [],
+      "expected_hinglish": "मैं इसे देखता हूँ और तुम्हें update करता हूँ।",
+      "must_preserve_meaning": "Promise to investigate the issue and follow up later.",
+      "expected_english_terms": [],
+      "actual_output": "मैं इलिंग करके आपसे पता देता हूँ।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.03,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_21",
+      "category": "phrasal_verbs",
+      "english": "Please bring up that bug during tomorrow's standup.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "कृपया कल के standup में उस bug का ज़िक्र करना।",
+      "must_preserve_meaning": "Raise/mention the bug during the meeting (not physically carry it up).",
+      "expected_english_terms": [
+        "bug",
+        "standup"
+      ],
+      "actual_output": "कल की स्टाडुम में तो है या गर्भावस्था की ब्लग को आप जोड़ने?",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.338,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "bug",
+          "standup"
+        ]
+      }
+    },
+    {
+      "id": "bench_22",
+      "category": "phrasal_verbs",
+      "english": "We ran out of memory halfway through rendering the video.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "Video render करते-करते बीच में ही memory खत्म हो गई।",
+      "must_preserve_meaning": "System exhausted RAM before video rendering finished.",
+      "expected_english_terms": [
+        "video",
+        "memory",
+        "render"
+      ],
+      "actual_output": "मालूम होता था कि मेमोリー रिडरिंग वीडियो में आधे समय में खाली हुई।",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.364,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "video",
+          "memory",
+          "render"
+        ]
+      }
+    },
+    {
+      "id": "bench_23",
+      "category": "ambiguous_expressions",
+      "english": "That's a hard pass for me.",
+      "context_before": [
+        "Should we rewrite the whole backend over the weekend?"
+      ],
+      "context_after": [],
+      "expected_hinglish": "मेरी तरफ़ से तो बिल्कुल ना है।",
+      "must_preserve_meaning": "Strong, definite refusal (must NOT translate 'hard' as कठिन).",
+      "expected_english_terms": [],
+      "actual_output": "यह मुझे कठिन पास देना.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 0.808,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": []
+      }
+    },
+    {
+      "id": "bench_24",
+      "category": "ambiguous_expressions",
+      "english": "He pulled off the launch despite every single delay.",
+      "context_before": [],
+      "context_after": [],
+      "expected_hinglish": "हर delay के बावजूद उसने launch कामयाब कर दिखाया।",
+      "must_preserve_meaning": "Succeeded in completing the launch despite obstacles (must NOT translate 'pull off' literally).",
+      "expected_english_terms": [
+        "launch",
+        "delay"
+      ],
+      "actual_output": "उसने इक्सट्रेम समय लांच को परियोजना करके खत्म कर दिया.",
+      "status": "ok",
+      "error": null,
+      "latency_sec": 1.233,
+      "checks": {
+        "non_empty": true,
+        "has_devanagari": true,
+        "retained_terms": [],
+        "missing_terms": [
+          "launch",
+          "delay"
+        ]
+      }
+    }
+  ]
+}
