@@ -27,6 +27,15 @@ ALLOWED_CONTENT_TYPES = {
 UPLOAD_CHUNK_SIZE = 1024 * 1024  # 1 MB chunks
 MAX_UPLOAD_SIZE_BYTES = int(os.getenv("DUBVOICE_MAX_UPLOAD_MB", "500")) * 1024 * 1024
 
+CORS_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv(
+        "DUBVOICE_CORS_ORIGINS",
+        "http://localhost:3000,http://127.0.0.1:3000",
+    ).split(",")
+    if origin.strip()
+]
+
 
 def ensure_directories() -> None:
     """Create required upload and job output directories if missing."""

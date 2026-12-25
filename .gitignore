@@ -32,6 +32,12 @@ backend/uploads/
 *.sqlite
 *.sqlite3
 
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
 # IDE
 .vscode/
 .idea/

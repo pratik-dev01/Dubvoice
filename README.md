@@ -14,6 +14,7 @@ An AI-powered English-to-Hindi video dubbing pipeline built incrementally in Pyt
 | Phase 6 | Video Rendering (FFmpeg + FFprobe) | Done | `backend/src/render_video.py`, `backend/output/dubbed_video.mp4` |
 | Phase 7 | FastAPI Backend | Complete | `backend/src/api.py`, `config.py`, `job_manager.py`, `pipeline.py` |
 | Phase 8 | Database & Job Management (SQLite + SQLAlchemy) | Complete | `backend/src/database.py`, `models.py`, `job_manager.py`, `backend/dubvoice.db` |
+| Phase 9 | Next.js Frontend (App Router + TypeScript + Tailwind) | Complete (run `npm install` locally) | `frontend/` |
 
 ## Project Structure
 
@@ -165,5 +166,16 @@ Interactive API docs are available at `http://127.0.0.1:8000/docs`.
 - **Phase 5 (sync)** uses pure silence in gaps (no background music/SFX mixing yet) and speeds up longer Hindi segments via FFmpeg `atempo` (preserving pitch).
 - **Phase 6 (render)** outputs audio-only dubbing (no AI lip sync yet).
 
+## Running the Frontend (Phase 9)
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000` with FastAPI running on `http://127.0.0.1:8000`.
+Configure the API URL in `frontend/.env.local` (`NEXT_PUBLIC_API_BASE_URL`).
+
 ## Next Steps
-- Frontend UI, background workers/queue (e.g. Redis/Celery) for multi-user concurrency, and optional lip synchronization.
+- Install `frontend/` packages, verify live end-to-end dubbing from the browser, and consider Phase 10 (deployment, PostgreSQL + Redis/Celery workers, authentication, and optional lip sync).
