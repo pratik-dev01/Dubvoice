@@ -22,9 +22,15 @@ huggingface/
 *.mp3
 *.m4a
 
-# Generated outputs
+# Generated outputs and uploads
+backend/input/
 backend/output/
 backend/uploads/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
 
 # IDE
 .vscode/
