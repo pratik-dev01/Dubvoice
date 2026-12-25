@@ -12,8 +12,8 @@ An AI-powered English-to-Hindi video dubbing pipeline built incrementally in Pyt
 | Phase 4 | Speech Generation (Hindi TTS, `edge-tts`) | Done | `backend/src/tts.py`, `backend/output/hindi_segments/`, `backend/output/hindi_audio.wav`, `backend/output/audio_metadata.json` |
 | Phase 5 | Audio Synchronization (FFmpeg `atempo`) | Done | `backend/src/sync_audio.py`, `backend/output/synchronized_hindi_audio.wav`, `backend/output/sync_report.json` |
 | Phase 6 | Video Rendering (FFmpeg + FFprobe) | Done | `backend/src/render_video.py`, `backend/output/dubbed_video.mp4` |
-| Phase 7 | FastAPI Backend | Complete (requires `python-multipart` to run live) | `backend/src/api.py`, `config.py`, `job_manager.py`, `pipeline.py` |
-| Phase 8 | Database & Job Management (SQLite + SQLAlchemy) | In Progress (Task 1 Done) | `backend/src/database.py`, `backend/dubvoice.db` |
+| Phase 7 | FastAPI Backend | Complete | `backend/src/api.py`, `config.py`, `job_manager.py`, `pipeline.py` |
+| Phase 8 | Database & Job Management (SQLite + SQLAlchemy) | Complete | `backend/src/database.py`, `models.py`, `job_manager.py`, `backend/dubvoice.db` |
 
 ## Project Structure
 
@@ -46,11 +46,13 @@ dubvoice/
 │   │   ├── render_video.py                # Lossless video copy + AAC muxing
 │   │   ├── config.py                      # Configurable paths & upload limits
 │   │   ├── pipeline.py                    # End-to-end process_video() orchestrator
-│   │   ├── job_manager.py                 # Thread-safe in-memory upload/job store
+│   │   ├── job_manager.py                 # SQLite-backed upload/job manager
 │   │   ├── api.py                         # FastAPI REST endpoints
-│   │   └── database.py                    # SQLite + SQLAlchemy engine/session setup
+│   │   ├── database.py                    # SQLite + SQLAlchemy engine/session setup
+│   │   └── models.py                      # Video & DubbingJob ORM models
 │   └── tests/
 │       ├── test_api.py
+│       ├── test_database_persistence.py
 │       ├── test_model_loading.py
 │       ├── test_translate_pipeline.py
 │       ├── test_tts.py
@@ -164,5 +166,4 @@ Interactive API docs are available at `http://127.0.0.1:8000/docs`.
 - **Phase 6 (render)** outputs audio-only dubbing (no AI lip sync yet).
 
 ## Next Steps
-- **Phase 8:** Add SQLAlchemy `Video` and `DubbingJob` models and replace the in-memory `JobManager` with SQLite persistence.
-- **Future:** Frontend UI, background workers/queue (e.g. Redis/Celery), and optional lip synchronization.
+- Frontend UI, background workers/queue (e.g. Redis/Celery) for multi-user concurrency, and optional lip synchronization.

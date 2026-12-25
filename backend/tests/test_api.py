@@ -8,6 +8,8 @@ from unittest.mock import patch
 
 from fastapi import BackgroundTasks, HTTPException, UploadFile
 from fastapi.responses import FileResponse
+from sqlalchemy import create_engine, event
+from sqlalchemy.orm import sessionmaker
 from starlette.datastructures import Headers
 
 SRC_DIR = Path(__file__).resolve().parent.parent / "src"
@@ -15,6 +17,8 @@ sys.path.insert(0, str(SRC_DIR))
 
 import api  # noqa: E402
 import config  # noqa: E402
+from database import Base  # noqa: E402
+import models  # noqa: E402, F401
 from job_manager import JobManager  # noqa: E402
 from pipeline import extract_audio  # noqa: E402
 
@@ -34,7 +38,21 @@ class Phase7APITests(unittest.TestCase):
         self.input_dir = base / "input"
         self.output_dir = base / "output"
         self.jobs_dir = self.output_dir / "jobs"
-        self.manager = JobManager()
+        self.db_path = base / "test_dubvoice.db"
+        self.engine = create_engine(
+            f"sqlite:///{self.db_path}",
+            connect_args={"check_same_thread": False},
+        )
+
+        @event.listens_for(self.engine, "connect")
+        def _fk_on(dbapi_conn, _rec):
+            cur = dbapi_conn.cursor()
+            cur.execute("PRAGMA foreign_keys=ON")
+            cur.close()
+
+        Base.metadata.create_all(bind=self.engine)
+        session_factory = sessionmaker(autocommit=False, autoflush=False, bind=self.engine)
+        self.manager = JobManager(session_factory=session_factory)
 
         self.patchers = [
             patch.object(config, "INPUT_DIR", self.input_dir),
@@ -49,6 +67,7 @@ class Phase7APITests(unittest.TestCase):
     def tearDown(self):
         for p in self.patchers:
             p.stop()
+        self.engine.dispose()
         self.tmpdir.cleanup()
 
     def test_health_check(self):

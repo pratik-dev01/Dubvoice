@@ -1,5 +1,6 @@
 import sys
 import uuid
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import BackgroundTasks, FastAPI, File, HTTPException, UploadFile
@@ -10,6 +11,7 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 import config  # noqa: E402
+from database import init_db  # noqa: E402
 from job_manager import JobManager  # noqa: E402
 from pipeline import process_video  # noqa: E402
 
@@ -18,10 +20,19 @@ BACKEND_DIR = config.BACKEND_DIR
 UPLOADS_DIR = config.INPUT_DIR
 OUTPUT_DIR = config.OUTPUT_DIR
 
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    config.ensure_directories()
+    init_db()
+    yield
+
+
 app = FastAPI(
     title="DubVoice API",
     description="REST API for the DubVoice English-to-Hindi video dubbing pipeline.",
-    version="0.2.0",
+    version="0.3.0",
+    lifespan=lifespan,
 )
 
 job_manager = JobManager()
@@ -110,13 +121,17 @@ async def upload_video(file: UploadFile = File(...)) -> dict:
         destination.unlink(missing_ok=True)
         raise HTTPException(status_code=400, detail="Uploaded file is empty.")
 
-    job_manager.register_upload(
-        file_id=file_id,
-        original_filename=safe_name,
-        stored_path=destination,
-        file_size=total_bytes,
-        content_type=file.content_type,
-    )
+    try:
+        job_manager.register_upload(
+            file_id=file_id,
+            original_filename=safe_name,
+            stored_path=destination,
+            file_size=total_bytes,
+            content_type=file.content_type,
+        )
+    except RuntimeError as exc:
+        destination.unlink(missing_ok=True)
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
 
     return {
         "file_id": file_id,
@@ -141,12 +156,15 @@ def start_dubbing(file_id: str, background_tasks: BackgroundTasks) -> dict:
         )
 
     config.ensure_directories()
-    job = job_manager.create_job(
-        file_id=file_id,
-        original_filename=upload["filename"],
-        input_path=input_path,
-        jobs_dir=config.JOBS_DIR,
-    )
+    try:
+        job = job_manager.create_job(
+            file_id=file_id,
+            original_filename=upload["filename"],
+            input_path=input_path,
+            jobs_dir=config.JOBS_DIR,
+        )
+    except RuntimeError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
     job_id = job["job_id"]
 
     background_tasks.add_task(job_manager.run_job, job_id, process_video)
